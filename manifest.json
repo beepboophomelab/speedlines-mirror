@@ -1,0 +1,95 @@
+{
+ "schema": 1,
+ "sources": [
+  {
+   "name": "flyitaly",
+   "format": "adsbx_v2",
+   "needs_key": true,
+   "key_header": "X-Api-Key",
+   "template": "https://api.flyitalyadsb.com/api/aircraft/v2/lat/{lat}/lon/{lon}/dist/{nm}/"
+  },
+  {
+   "name": "adsbfi",
+   "format": "readsb",
+   "needs_key": false,
+   "template": "https://opendata.adsb.fi/api/v3/lat/{lat}/lon/{lon}/dist/{nm}"
+  },
+  {
+   "name": "adsblol",
+   "format": "readsb",
+   "needs_key": false,
+   "template": "https://api.adsb.lol/v2/lat/{lat}/lon/{lon}/dist/{nm}"
+  }
+ ],
+ "source_order": {
+  "gift": [
+   "adsbfi",
+   "flyitaly",
+   "adsblol"
+  ],
+  "own": [
+   "adsbfi",
+   "flyitaly",
+   "adsblol"
+  ]
+ },
+ "tls": {
+  "session_max_h": {
+   "default_h": 1,
+   "flights-api.speedlines.uk": 25,
+   "displays.speedlines.uk": 25,
+   "opendata.adsb.fi": 16
+  }
+ },
+ "routes": [
+  {
+   "name": "adsbdb",
+   "format": "adsbdb",
+   "template": "https://api.adsbdb.com/v0/callsign/{callsign}"
+  }
+ ],
+ "firmware": {},
+ "intervals": {
+  "normal_s": 30,
+  "close_s": 15,
+  "quiet_s": 120,
+  "close_nm": 5,
+  "manifest_h": 24
+ },
+ "keys": {
+  "list": [
+   "list_signing_v1",
+   "list_signing_v2"
+  ],
+  "firmware": [
+   "firmware_signing_v1",
+   "firmware_signing_v2",
+   "firmware_signing_v3"
+  ]
+ },
+ "moved_to": null,
+ "list": {
+  "url": "https://beepboophomelab.github.io/speedlines-mirror/list.json",
+  "sig": "https://beepboophomelab.github.io/speedlines-mirror/list.json.sig",
+  "version": "2026.12.05.0500",
+  "sha256": "ebe239395259ad4ff21659759ac681792fad76e4e652b77f8e3777523f5e71f8",
+  "bytes": 81715
+ },
+ "lists": {
+  "1": {
+   "url": "https://beepboophomelab.github.io/speedlines-mirror/list.json",
+   "sig": "https://beepboophomelab.github.io/speedlines-mirror/list.json.sig",
+   "version": "2026.12.05.0500",
+   "sha256": "ebe239395259ad4ff21659759ac681792fad76e4e652b77f8e3777523f5e71f8",
+   "bytes": 81715
+  }
+ },
+ "key_url": "https://beepboophomelab.github.io/speedlines-mirror/keys/",
+ "locate_url": "https://beepboophomelab.github.io/speedlines-mirror/locate/",
+ "fonts": {
+  "css": "https://beepboophomelab.github.io/speedlines-mirror/fonts/fonts.css",
+  "sri": "sha384-7HTA9qjgC6G52kNCXBGZkJzNOqYPI9uG1FmjqQY1DY7VbQc54xNlaI4l1gi2aMnx"
+ },
+ "version": "2026.12.05.0500-65130d00",
+ "published": "2026-12-05T12:08:41Z"
+}
