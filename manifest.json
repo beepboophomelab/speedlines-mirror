@@ -82,17 +82,17 @@
  "list": {
   "url": "https://beepboophomelab.github.io/speedlines-mirror/list.json",
   "sig": "https://beepboophomelab.github.io/speedlines-mirror/list.json.sig",
-  "version": "2026.12.05.1309",
-  "sha256": "fdc998af3098f4436194ce60677d55d0a49bdefbc744ab2e33aed14601ce32bd",
-  "bytes": 81804
+  "version": "2026.12.06.0500",
+  "sha256": "2fd8397f761f4f8edba6b06d0159ac8aff6fa372b76e5541632ba6cb66400332",
+  "bytes": 81796
  },
  "lists": {
   "1": {
    "url": "https://beepboophomelab.github.io/speedlines-mirror/list.json",
    "sig": "https://beepboophomelab.github.io/speedlines-mirror/list.json.sig",
-   "version": "2026.12.05.1309",
-   "sha256": "fdc998af3098f4436194ce60677d55d0a49bdefbc744ab2e33aed14601ce32bd",
-   "bytes": 81804
+   "version": "2026.12.06.0500",
+   "sha256": "2fd8397f761f4f8edba6b06d0159ac8aff6fa372b76e5541632ba6cb66400332",
+   "bytes": 81796
   }
  },
  "key_url": "https://beepboophomelab.github.io/speedlines-mirror/keys/",
@@ -101,6 +101,6 @@
   "css": "https://beepboophomelab.github.io/speedlines-mirror/fonts/fonts.css",
   "sri": "sha384-7HTA9qjgC6G52kNCXBGZkJzNOqYPI9uG1FmjqQY1DY7VbQc54xNlaI4l1gi2aMnx"
  },
- "version": "2026.12.05.1309-c9d1f98a",
- "published": "2026-12-05T18:38:05Z"
+ "version": "2026.12.06.0500-2bb19f31",
+ "published": "2026-12-06T05:30:03Z"
 }
