@@ -51,12 +51,12 @@
  "firmware": {
   "matrixportal-led": {
    "beta": {
-    "version": "1.0.1",
-    "url": "https://beepboophomelab.github.io/speedlines-mirror/fw/matrixportal-led/1.0.1/firmware.bin",
-    "bytes": 1624960,
-    "sha256": "8ce74c8be1c93f249540bb3fccc5eae5af39a84d2aeab394e9af802095c67c16",
+    "version": "1.0.2",
+    "url": "https://beepboophomelab.github.io/speedlines-mirror/fw/matrixportal-led/1.0.2/firmware.bin",
+    "bytes": 1628880,
+    "sha256": "ab6c7616df71762b061a53ec8f1647bb0027498fc94ff80c0f8c927200a6feb6",
     "min_from": "1.0.0",
-    "sig": "3045022100a84b6b8c5b561fc821e6015a04fbb6e0328ddcc3a785a508c179be56636b5c7702201377ebfd95a1ee287c2ff29d3bd70160923e4b9353fed3a9a37c033fd5a8c99b"
+    "sig": "3046022100d0e59fde594eaa254610096c1ded62f846e38e80587bd4c9c8b6a38a25ba7ac1022100f647cea5229e48a0e1069408f0dd8bae82ec8523eb26ecb94ce47009f027c499"
    }
   }
  },
@@ -101,6 +101,6 @@
   "css": "https://beepboophomelab.github.io/speedlines-mirror/fonts/fonts.css",
   "sri": "sha384-7HTA9qjgC6G52kNCXBGZkJzNOqYPI9uG1FmjqQY1DY7VbQc54xNlaI4l1gi2aMnx"
  },
- "version": "2026.12.06.0500-2bb19f31",
- "published": "2026-12-06T05:30:03Z"
+ "version": "2026.12.06.0500-92ff4f23",
+ "published": "2026-12-07T10:16:05Z"
 }
